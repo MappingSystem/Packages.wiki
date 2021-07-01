@@ -1,0 +1,5 @@
+Welcome to the multiboot wiki!
+
+* [[How to Repair Error 15 File Not Found Issue in Windows|https://www.stellarinfo.com/blog/how-to-repair-the-error-15-file-not-found-issue-in-windows/]]
+* [[How to fix syslinux error creating a bootable USB stick in Windows?|https://askubuntu.com/a/604316/486942]]
+* [[Windows – Why did the flash drive become “read only” and (how) can I fix it?|https://itectec.com/superuser/did-the-flash-drive-become-read-only-and-how-can-i-fix-it/]]
